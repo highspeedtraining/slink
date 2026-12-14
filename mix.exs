@@ -47,7 +47,7 @@ defmodule Slink.MixProject do
       {:req, "~> 0.7"},
       {:mint_web_socket, "~> 1.0"},
       {:telemetry, "~> 1.0"},
-      {:plug, "~> 1.20"},
+      {:plug, "~> 1.20 and >= 1.20.5"},
       # Optional: only needed if you run the Events API adapter as a standalone server.
       {:bandit, "~> 1.14 and >= 1.14.1", optional: true},
       {:ex_doc, "~> 0.34", only: :dev, runtime: false},
