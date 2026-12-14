@@ -10,6 +10,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - **The optional `bandit` dependency now needs 1.14.1 or later** (was 1.12.5).
   Earlier releases carry 14 security advisories, including HIGH ones.
+- **`plug` now needs 1.20.5 or later** (was 1.20.0). 1.20.5 limits the
+  parameters parsed from a query string and the heap used decoding JSON
+  (CVE-2026-130409), and the headers in each multipart part (CVE-2026-135639).
+  `Slink.OAuth.Plug` parses query parameters on an unauthenticated endpoint.
+- Locked `mint` 1.11.0 → 1.12.0 and `hpax` 1.1.0 → 1.1.1, which fix six and
+  three advisories respectively (one CRITICAL in mint's TLS `partial_chain`
+  handling). Both reach slink transitively, so apps should update their own lock.
 
 ## [0.7.0] - 2026-10-14
 
